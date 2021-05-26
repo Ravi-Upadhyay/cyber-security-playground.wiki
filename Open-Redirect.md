@@ -15,7 +15,7 @@ ___
 
 ## Explanation<a name="explanation"></a>
 
-- Classification of Redirections
+### Classification of Redirections
   - HTTP Response
     - 300 Multiple Choice
     - 301 Moved Permanently
@@ -38,6 +38,10 @@ ___
     - PDFs
     - Java
     - Special URI handlers
+
+### Redirections in HTTP 
+
+In HTTP, redirection is triggered by a server sending a special redirect response to a request. Redirect responses have status codes that start with 3, and a Location header holding the URL to redirect to. For more details - [Here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections)
 
 ---
 
@@ -78,7 +82,7 @@ response.setHeader("Location", "https://originalwebsite.com" + newPath);
 // The complete URL could be 
 response.setHeader("Location", "https://originalwebsite.com.attacker.com");
 
-# Which means we will be redirected to - attacker.com domain
+// Which means we will be redirected to (302 Redirect) - attacker.com domain
 ```
 
 ---
