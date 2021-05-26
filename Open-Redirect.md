@@ -91,6 +91,7 @@ response.setHeader("Location", "https://originalwebsite.com.attacker.com");
 - [OWASP - Unvalidated Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html)
 - [PortSwigger - Open Redirection](https://portswigger.net/kb/issues/00500100_open-redirection-reflected)
 - [A PDF Document - For more details](https://owasp.org/www-pdf-archive/OWASP_Appsec_Research_2010_Redirects_XSLJ_by_Sirdarckcat_and_Thornmaker.pdf)
+- [Redirections in HTTP - MDN](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections)
 
 ---
 
