@@ -69,13 +69,13 @@ ___
 ### Code Snippets<a name="code-snippets"></a>
 
 ```java
-# Experiment Solution - Will it work if I use this at backend
+// Experiment Solution - Will it work if I use this at backend
 String newPath = request.getParameter("redirect");
 response.setHeader("Location", "https://originalwebsite.com" + newPath);
 
-# Runtime - (user input = .attacker.com)
-# https://originalwebsite.com/login?redirect=.attacker.com
-# The complete URL could be 
+// Runtime - (user input = .attacker.com)
+// https://originalwebsite.com/login?redirect=.attacker.com
+// The complete URL could be 
 https://originalwebsite.com.attacker.com
 
 # Which means we will be redirected to - attacker.com domain
