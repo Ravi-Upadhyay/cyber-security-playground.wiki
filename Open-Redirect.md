@@ -14,8 +14,34 @@ ___
 
 ## Explanation<a name="explanation"></a>
 
-1. This behavior can be leveraged to facilitate phishing attacks against users of the application.
-2. The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
+- Classification of Redirections
+  - HTTP Response
+    
+    - 300 Multiple Choice
+    - 301 Moved Permanently
+    - 302 Found
+    - 303 See Other
+    - 307 Temporary Redirect
+
+  - HTTP Location Header (`Location: http://example.org`)
+  - Refresh
+  - Meta Redirects (<meta http-equiv="Refresh" content="0; url=http://www.example.com/" />)
+  - JavaScript Redirects
+  
+    - window.open('http://0x.lv')
+    - location.replace('http://0x.lv')
+    - location.assign('http://0x.lv')
+    - location.href='http://0x.lv/'
+    - location='http://0x.v/'
+    - location.port='8080' //sorta 
+    - document.URL() //IE only
+
+  - Other methods
+
+    - Flash
+    - PDFs
+    - Java
+    - Special URI handlers
 
 ---
 
@@ -27,26 +53,25 @@ ___
 
 ## Exploitations<a name="exploitations"></a>
 
-1. This behavior can be leveraged to facilitate phishing attacks against users of the application.
-2. The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
+-
 
 ---
 
 ## Fixes<a name="fixes"></a>
 
-1. If possible, applications should avoid incorporating user-controllable data into redirection targets. 
-2. Do not try to write a parser for URL to check if every URL is proper
+- If possible, applications should avoid incorporating user-controllable data into redirection targets. 
+- Do not try to write a parser for URL to check if every URL is proper
   - Not feasible, to blacklist all the possible URLs
   - There are different ways of writing the URLs, there are also URL shortener services.
-3. Maintain a server-side list of all URLs that are permitted for redirection. Instead of passing the target URL as a parameter to the redirector, pass an index into this list.
+- Maintain a server-side list of all URLs that are permitted for redirection. Instead of passing the target URL as a parameter to the redirector, pass an index into this list.
 
 > Thumb Rule: URLs are evil, URL - Unfortunate Redirect Launchers
 
 ---
 ## Resources Over Web<a name="resources"></a>
 
-1. [OWASP - Unvalidated Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html)
-2. [PortSwigger - Open Redirection](https://portswigger.net/kb/issues/00500100_open-redirection-reflected)
+- [OWASP - Unvalidated Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html)
+- [PortSwigger - Open Redirection](https://portswigger.net/kb/issues/00500100_open-redirection-reflected)
 
 ---
 
