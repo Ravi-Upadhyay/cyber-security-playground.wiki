@@ -76,7 +76,7 @@ response.setHeader("Location", "https://originalwebsite.com" + newPath);
 // Runtime - (user input = .attacker.com)
 // https://originalwebsite.com/login?redirect=.attacker.com
 // The complete URL could be 
-https://originalwebsite.com.attacker.com
+response.setHeader("Location", "https://originalwebsite.com.attacker.com");
 
 # Which means we will be redirected to - attacker.com domain
 ```
