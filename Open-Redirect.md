@@ -12,11 +12,10 @@ ___
 
 ___
 
----
-
 ## Explanation<a name="explanation"></a>
 
-1. <!-- link to code snippets -->
+1. This behavior can be leveraged to facilitate phishing attacks against users of the application.
+2. The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
 
 ---
 
@@ -28,13 +27,20 @@ ___
 
 ## Exploitations<a name="exploitations"></a>
 
-1. <!-- link/list the best practices related to this -->
+1. This behavior can be leveraged to facilitate phishing attacks against users of the application.
+2. The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
 
 ---
 
 ## Fixes<a name="fixes"></a>
 
-1. <!-- link/list the best practices related to this -->
+1. If possible, applications should avoid incorporating user-controllable data into redirection targets. 
+2. Do not try to write a parser for URL to check if every URL is proper
+  - Not feasible, to blacklist all the possible URLs
+  - There are different ways of writing the URLs, there are also URL shortener services.
+3. Maintain a server-side list of all URLs that are permitted for redirection. Instead of passing the target URL as a parameter to the redirector, pass an index into this list.
+
+> Thumb Rule: URLs are evil, URL - Unfortunate Redirect Launchers
 
 ---
 ## Resources Over Web<a name="resources"></a>
