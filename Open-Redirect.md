@@ -16,18 +16,15 @@ ___
 
 - Classification of Redirections
   - HTTP Response
-    
     - 300 Multiple Choice
     - 301 Moved Permanently
     - 302 Found
     - 303 See Other
     - 307 Temporary Redirect
-
   - HTTP Location Header (`Location: http://example.org`)
   - Refresh
   - Meta Redirects (<meta http-equiv="Refresh" content="0; url=http://www.example.com/" />)
   - JavaScript Redirects
-  
     - window.open('http://0x.lv')
     - location.replace('http://0x.lv')
     - location.assign('http://0x.lv')
@@ -35,9 +32,7 @@ ___
     - location='http://0x.v/'
     - location.port='8080' //sorta 
     - document.URL() //IE only
-
   - Other methods
-
     - Flash
     - PDFs
     - Java
@@ -53,7 +48,11 @@ ___
 
 ## Exploitations<a name="exploitations"></a>
 
--
+- An attacker can construct a URL within the application that causes a redirection to an arbitrary external domain. 
+- This behavior can be leveraged to facilitate phishing attacks against users of the application.
+- The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
+
+
 
 ---
 
