@@ -26,13 +26,13 @@ ___
   - Refresh
   - Meta Redirects (<meta http-equiv="Refresh" content="0; url=http://www.example.com/" />)
   - JavaScript Redirects
-    - window.open('http://0x.lv')
-    - location.replace('http://0x.lv')
-    - location.assign('http://0x.lv')
-    - location.href='http://0x.lv/'
-    - location='http://0x.v/'
-    - location.port='8080' //sorta 
-    - document.URL() //IE only
+    - `window.open('http://0x.lv')`
+    - `location.replace('http://0x.lv')`
+    - `location.assign('http://0x.lv')`
+    - `location.href='http://0x.lv/'`
+    - `location='http://0x.v/'`
+    - `location.port='8080' //sorta `
+    - `document.URL() //IE only`
   - Other methods
     - Flash
     - PDFs
@@ -41,7 +41,7 @@ ___
 
 ### Redirections in HTTP 
 
-In HTTP, redirection is triggered by a server sending a special redirect response to a request. Redirect responses have status codes that start with 3, and a Location header holding the URL to redirect to. For more details - [Here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections)
+In HTTP, redirection is triggered by a server sending a special redirect response to a request. Redirect responses have status codes that start with `3`, and a `Location header` holding the URL to redirect to. For more details - [Here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Redirections)
 
 ---
 
