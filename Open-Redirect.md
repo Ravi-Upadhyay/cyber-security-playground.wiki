@@ -7,6 +7,7 @@ ___
 - [Risk Matrix](#risk-matrix)
 - [Exploitations](#exploitations)
 - [Fixes](#fixes)
+    - [Code Snippets](#code-snippets)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
 
@@ -51,8 +52,7 @@ ___
 - An attacker can construct a URL within the application that causes a redirection to an arbitrary external domain. 
 - This behavior can be leveraged to facilitate phishing attacks against users of the application.
 - The ability to use an authentic application URL, targeting the correct domain and with a valid SSL certificate (if SSL is used), lends credibility to the phishing attack because many users, even if they verify these features, will not notice the subsequent redirection to a different domain.
-
-
+- Open Redirect to XSS: `https://www.originalwebsite.com/login?redirect=javascript:alert(document.cookie)`
 
 ---
 
@@ -66,14 +66,30 @@ ___
 
 > Thumb Rule: URLs are evil, URL - Unfortunate Redirect Launchers
 
+### Code Snippets<a name="code-snippets"></a>
+
+```java
+# Experiment Solution - Will it work if I use this at backend
+String newPath = request.getParameter("redirect");
+response.setHeader("Location", "https://originalwebsite.com" + newPath);
+
+# Runtime - (user input = .attacker.com)
+# https://originalwebsite.com/login?redirect=.attacker.com
+# The complete URL could be 
+https://originalwebsite.com.attacker.com
+
+# Which means we will be redirected to - attacker.com domain
+```
+
 ---
 ## Resources Over Web<a name="resources"></a>
 
 - [OWASP - Unvalidated Redirects](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html)
 - [PortSwigger - Open Redirection](https://portswigger.net/kb/issues/00500100_open-redirection-reflected)
+- [A PDF Document - For more details](https://owasp.org/www-pdf-archive/OWASP_Appsec_Research_2010_Redirects_XSLJ_by_Sirdarckcat_and_Thornmaker.pdf)
 
 ---
 
 ## To do list<a name="to-do"></a>
 
-1. <!-- list of the to do points about this document, till the document is not completed -->
+[] Explore the variations of Open Redirect.
