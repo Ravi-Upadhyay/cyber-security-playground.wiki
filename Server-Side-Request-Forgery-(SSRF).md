@@ -43,7 +43,7 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 
 ### Check all the open ports
 
-- One can use a tool called **nmap** to see all the open ports of a server. For more details see [Here]() 
+- One can use a tool called **nmap** to see all the open ports of a server. For more details see [Here](https://github.com/Ravi-Upadhyay/cyber-security-playground/wiki/Tools#st-nmap) 
 
 ---
 
