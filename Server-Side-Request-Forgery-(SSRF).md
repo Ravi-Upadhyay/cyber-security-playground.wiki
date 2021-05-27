@@ -7,6 +7,7 @@ ___
 - [Risk Matrix](#risk-matrix)
 - [Exploitations](#exploitations)
 - [Fixes](#fixes)
+    - [Tips & Tricks](#tips-tricks)
     - [Code Snippets](#code-snippets)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
@@ -55,6 +56,9 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 - Create white-list of the accepted IP address and DNS records of internal server connections. 
 - Disable unused URL schemas/ports. i.e. ftp://, file://, dict://
 
+### Tips & Tricks<a name="tips-tricks"></a>
+
+- Blacklist based input filters is not good option as there are several ways to circumvent. For more details [Here](https://github.com/Ravi-Upadhyay/cyber-security-playground/wiki/Useful-Concepts#ip-address-representations)
 
 ### Code Snippets<a name="code-snippets"></a>
 
