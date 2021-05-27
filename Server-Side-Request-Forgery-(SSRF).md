@@ -73,6 +73,7 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 - [Port Swigger - SSRF](https://portswigger.net/web-security/ssrf)
 - [OWASP - SSRF](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery)
 - [OWASP - SSRF Bible PDF](https://cheatsheetseries.owasp.org/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf)
+- [OWASP - Cheatsheet - SSRF](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)
 - [Exploiting Open Internal Ports - List of common ports](https://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-sg-en-4/ch-ports.html)
 
 ---
