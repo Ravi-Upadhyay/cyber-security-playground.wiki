@@ -19,8 +19,8 @@ ___
 - Useful Commands 
 
 ```bash
-// Example - Getting info about all the ports of the server.
-// Needs to be executed outside of the server. in this example checking ports of docker instance.
+# Example - Getting info about all the ports of the server.
+# Needs to be executed outside of the server. in this example checking ports of docker instance.
 nmap -Pn 127.0.0.1
 ```
 
