@@ -43,7 +43,8 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 
 ### Check all the open ports
 
-- One can use a tool called **nmap** to see all the open ports of a server. For more details see [Here](https://github.com/Ravi-Upadhyay/cyber-security-playground/wiki/Tools#st-nmap) 
+- One can use a tool called **nmap** to see all the open ports of a server (externally). For more details see [Here](https://github.com/Ravi-Upadhyay/cyber-security-playground/wiki/Tools#st-nmap) 
+- To exploit, we can check common ports (internally) i.e. for checking sql port we can construct URL `http://127.0.0.1`. For the list of the common ports, see [Here](https://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-sg-en-4/ch-ports.html)
 
 ---
 
@@ -68,6 +69,7 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 - [Port Swigger - SSRF](https://portswigger.net/web-security/ssrf)
 - [OWASP - SSRF](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery)
 - [OWASP - SSRF Bible PDF](https://cheatsheetseries.owasp.org/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf)
+- [Exploiting Open Internal Ports - List of common ports](https://web.mit.edu/rhel-doc/4/RH-DOCS/rhel-sg-en-4/ch-ports.html)
 
 ---
 
