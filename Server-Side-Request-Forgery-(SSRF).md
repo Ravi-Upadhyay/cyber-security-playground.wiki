@@ -15,7 +15,14 @@ ___
 
 ## Explanation<a name="explanation"></a>
 
+The target application may have functionality for importing data from a URL, publishing data to a URL or otherwise reading data from a URL that can be tampered with. The attacker modifies the calls to this functionality by supplying a completely different URL or by manipulating how URLs are built (path traversal etc.)
+
 Parameter tampering, allowing an attacker to send requests on behalf of the web application server, making it to appear internal for the victim server.
+
+- Cloud server meta-data - For example AWS provide a REST interface on `http://169.254.169.254/` where important configuration and keys can be extracted.
+- Database HTTP interfaces.
+- Internal REST interfaces.
+- Files - using `<file://>` URIs
 
 ### SSRF attacks against server itself
 
@@ -33,6 +40,10 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 
 - A successful SSRF attack can often result in unauthorized actions or access to data within the organization, either in the vulnerable application itself or on other back-end systems that the application can communicate with. Often exploit trust relationships.
 - In some situations, the SSRF vulnerability might allow an attacker to perform arbitrary command execution.
+
+### Check all the open ports
+
+- One can use a tool called **nmap** to see all the open ports of a server. For more details see [Here]() 
 
 ---
 
