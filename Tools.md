@@ -4,7 +4,7 @@ This page is dedicated for the tools and softwares
 
 - [System Tools](#system-tools)
   - [Burp Suite](#st-burp-suite)
-  - [NMap](#st-nmap)
+  - [NMAP Security Scanner](#st-nmap)
 - [Online Tools](#online-tools)
 
 ___
@@ -13,10 +13,11 @@ ___
 
 ### Burp Suite<a name="st-burp-suite"></a>
 
-### NMap<a name="st-nmap"></a>
+### NMAP Security Scanner<a name="st-nmap"></a>
 
 - Website - [Download NMap](https://nmap.org/)
-- Useful Commands 
+- Description - Nmap ("Network Mapper") is a free and open source (license) utility for network discovery and security auditing. 
+- Useful Commands - 
 
 ```bash
 # Example - Getting info about all the ports of the server.
