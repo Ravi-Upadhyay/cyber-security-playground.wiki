@@ -66,7 +66,8 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 ## Resources Over Web<a name="resources"></a>
 
 - [Port Swigger - SSRF](https://portswigger.net/web-security/ssrf)
-- [OWASP - IDOR Cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html)
+- [OWASP - SSRF](https://owasp.org/www-community/attacks/Server_Side_Request_Forgery)
+- [OWASP - SSRF Bible PDF](https://cheatsheetseries.owasp.org/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_SSRF_Bible.pdf)
 
 ---
 
