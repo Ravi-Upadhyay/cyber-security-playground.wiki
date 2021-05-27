@@ -15,19 +15,20 @@ ___
 
 ## Explanation<a name="explanation"></a>
 
-
+Parameter tampering, allowing an attacker to send requests on behalf of the web application server, making it to appear internal for the victim server.
 
 ---
 
 ## Risk Matrix<a name="risk-matrix"></a>
 
-1. <!-- link/list the best practices related to this -->
+- Server Side Request Forgery is a severe vulnerability, so depending on the possible impact it can be considered as High risk or even Critical (especially if OS command execution can be achieved).
 
 ---
 
 ## Exploitations<a name="exploitations"></a>
 
-
+- A successful SSRF attack can often result in unauthorized actions or access to data within the organization, either in the vulnerable application itself or on other back-end systems that the application can communicate with. Often exploit trust relationships.
+- In some situations, the SSRF vulnerability might allow an attacker to perform arbitrary command execution.
 
 ---
 
@@ -45,7 +46,7 @@ ___
 ---
 ## Resources Over Web<a name="resources"></a>
 
-- [Port Swigger - IDOR](https://portswigger.net/web-security/access-control/idor)
+- [Port Swigger - SSRF](https://portswigger.net/web-security/ssrf)
 - [OWASP - IDOR Cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html)
 
 ---
