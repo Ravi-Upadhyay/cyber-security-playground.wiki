@@ -17,6 +17,10 @@ ___
 
 Parameter tampering, allowing an attacker to send requests on behalf of the web application server, making it to appear internal for the victim server.
 
+### SSRF attacks against server itself
+
+
+
 ---
 
 ## Risk Matrix<a name="risk-matrix"></a>
@@ -34,6 +38,10 @@ Parameter tampering, allowing an attacker to send requests on behalf of the web 
 
 ## Fixes<a name="fixes"></a>
 
+- Avoid user input to make requests on behalf of server.
+- All internal resources should have proper authentication mechanisms. It is common that security of internal systems as databases, mongoDB, Redis, ElasticSearch are not properly secured. 
+- Create white-list of the accepted IP address and DNS records of internal server connections. 
+- Disable unused URL schemas/ports. i.e. ftp://, file://, dict://
 
 
 ### Code Snippets<a name="code-snippets"></a>
