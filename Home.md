@@ -34,4 +34,4 @@ ___
 
 ## To do list<a name="to-do"></a>
 
-1. <!-- list of the to do points about this document, till the document is not completed -->
+- Make a cheat sheet about vulnerable files & paths in Linux. 
