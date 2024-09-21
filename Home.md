@@ -5,12 +5,20 @@ ___
 
 ## Index
 
+- [My mind map vulnerabilities](#mind-map)
 - [Code snippets](#code-snippets)
 - [Best practices](#best-practices)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
 
 ___
+
+---
+
+
+## My mind map vulnerabilities<a name="mind-map"></a>
+
+![Mind map](resources/images/CyberSecurity_MindMap-02-Vulnerabilities.webp)
 
 ---
 
