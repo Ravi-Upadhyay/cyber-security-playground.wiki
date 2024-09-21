@@ -18,7 +18,7 @@ ___
 
 ## My mind map vulnerabilities<a name="mind-map"></a>
 
-![Mind map](resources/images/CyberSecurity_MindMap-02-Vulnerabilities.webp)
+![Mind map](https://github.com/Ravi-Upadhyay/cyber-security-playground/blob/main/resources/images/CyberSecurity_MindMap-02-Vulnerabilities.webp)
 
 ---
 
