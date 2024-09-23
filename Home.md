@@ -6,7 +6,6 @@ ___
 ## Index
 
 - [My mind map vulnerabilities](#mind-map)
-- [Code snippets](#code-snippets)
 - [Best practices](#best-practices)
 - [Resources Over Web](#resources)
 - [To do list](#to-do)
@@ -15,28 +14,24 @@ ___
 
 ---
 
-
 ## My mind map vulnerabilities<a name="mind-map"></a>
 
 ![Mind map](https://github.com/Ravi-Upadhyay/cyber-security-playground/blob/main/resources/images/CyberSecurity_MindMap-02-Vulnerabilities.webp)
 
 ---
 
-## Code Snippets<a name="code-snippets"></a>
-
-1. <!-- link to code snippets -->
-
----
-
 ## Best Practices<a name="best-practices"></a>
 
-1. <!-- link/list the best practices related to this -->
+1. To keep your self update, information resource -  OWASP: Open Web Application Security Project. i.e, [OWASP API Top 10](https://owasp.org/API-Security/editions/2023/en/0x11-t10/). 
+
 
 ---
 
 ## Resources Over Web<a name="resources"></a>
 
-1. <!-- list of the resources over web -->
+1. [OWASP API Top 10 - 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
+2. [OWASP API Top 10 - 2019](https://owasp.org/API-Security/editions/2019/en/0x11-t10/)
+2. [PayloadsAllTheThings - Github Repo](https://github.com/swisskyrepo/PayloadsAllTheThings)
 
 ---
 
