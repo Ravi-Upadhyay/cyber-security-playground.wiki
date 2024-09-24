@@ -33,5 +33,7 @@ ___
 ### Exploit Template Engine Payloads: 
 
 - [PayloadsAllTheThings - Github Repo](https://github.com/swisskyrepo/PayloadsAllTheThings)
+- [Postman Official learning](https://learning.postman.com/)
+- [Burp Suite Official documentation](https://portswigger.net/burp/documentation)
 
 ___

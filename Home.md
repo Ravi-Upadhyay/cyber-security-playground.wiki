@@ -38,3 +38,10 @@ ___
 ## To do list<a name="to-do"></a>
 
 - Make a cheat sheet about vulnerable files & paths in Linux. 
+- Get yourself more familiar with the tools 
+- Make a cheat sheet about the tools you are using.
+    - Burp Suite
+    - Postman
+    - NMAP Security Scanner
+    - Nessus
+    - Acunetix
