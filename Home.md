@@ -31,7 +31,9 @@ ___
 
 1. [OWASP API Top 10 - 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 2. [OWASP API Top 10 - 2019](https://owasp.org/API-Security/editions/2019/en/0x11-t10/)
-2. [PayloadsAllTheThings - Github Repo](https://github.com/swisskyrepo/PayloadsAllTheThings)
+3. [PayloadsAllTheThings - Github Repo](https://github.com/swisskyrepo/PayloadsAllTheThings)
+4. [Secrity cheat sheets - Dockers and other](https://github.com/OWASP/CheatSheetSeries/blob/3a8134d792528a775142471b1cb14433b4fda3fb/cheatsheets/Docker_Security_Cheat_Sheet.md#rule-7---limit-resources-memory-cpu-file-descriptors-processes-restarts)
+5. [OWASP Authentication cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html#protect-against-automated-attacks)
 
 ---
 
